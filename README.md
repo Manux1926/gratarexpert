@@ -7,3 +7,5 @@ Site: https://gratarexpert.online — conținut în `site_gratarexpert.py` (ghid
 Verificare Profitshare: etichetele `PS_META` în `<head>` și fișierele `<cod>.html` (`PS_CODES` din build.py) în rădăcina site-ului.
 
 Opțional, `site_<sid>_a.py` adaugă articole noi (`PAGES`), corecturi de produse (`PATCH`) și actualizări ale ghidurilor (câmpul `modified` pentru data actualizării).
+
+Statistici: Cloudflare Web Analytics (gratuit, fără cookie-uri), un token pe domeniu în `CF_TOKENS` din build.py.
