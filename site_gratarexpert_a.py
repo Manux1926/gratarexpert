@@ -308,3 +308,8 @@ _UPD = {
 for _p in _s.SITE['pages']:
     if _p['slug'] in _UPD:
         _p.update(_UPD[_p['slug']])
+
+
+# --- 2 dic 2026: model RoboAsig: caseta de oferta sus duce la unealta site-ului
+import site_gratarexpert as _s_top
+_s_top.SITE['top_offer'] = {'text': '<b>Câtă carne îți trebuie?</b> Calculează carnea, micii și cărbunele pentru oricâte persoane.', 'href': '/calculator-gratar.html', 'btn': 'Calculează acum'}
