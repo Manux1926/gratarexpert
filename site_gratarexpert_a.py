@@ -313,3 +313,48 @@ for _p in _s.SITE['pages']:
 # --- 2 dic 2026: model RoboAsig: caseta de oferta sus duce la unealta site-ului
 import site_gratarexpert as _s_top
 _s_top.SITE['top_offer'] = {'text': '<b>Câtă carne îți trebuie?</b> Calculează carnea, micii și cărbunele pentru oricâte persoane.', 'href': '/calculator-gratar.html', 'btn': 'Calculează acum'}
+
+
+# --- 4 dic 2026: portada escaparate (build.py showcase) cu 3 grătare
+import site_gratarexpert as _s_show
+_SVG = """<svg class="xh-svg" viewBox="0 0 900 420" role="img" aria-label="Animație: grătar cu flăcări și fum">
+<g class="xq-smoke" fill="#cfd5dc"><circle cx="420" cy="150" r="22"/><circle cx="460" cy="130" r="26"/><circle cx="500" cy="155" r="20"/></g>
+<g class="xq-smoke2" fill="#cfd5dc"><circle cx="440" cy="150" r="18"/><circle cx="480" cy="140" r="22"/></g>
+<path d="M300 210 Q450 360 600 210z" fill="#1f1f22"/><rect x="290" y="196" width="320" height="18" rx="9" fill="#2b2b30"/>
+<g class="xq-fl"><path d="M370 210 q12 -40 24 0z" fill="#ff7a1a"/><path d="M420 210 q14 -55 28 0z" fill="#ffb21a"/><path d="M475 210 q12 -45 24 0z" fill="#ff7a1a"/><path d="M520 210 q10 -35 20 0z" fill="#ffb21a"/></g>
+<g stroke="#9aa3ad" stroke-width="4"><line x1="310" y1="198" x2="590" y2="198"/></g>
+<g class="xq-food"><rect x="350" y="180" width="70" height="16" rx="8" fill="#a8432a"/><rect x="440" y="180" width="70" height="16" rx="8" fill="#b9532f"/><rect x="525" y="182" width="45" height="14" rx="7" fill="#a8432a"/></g>
+<line x1="380" y1="300" x2="340" y2="400" stroke="#2b2b30" stroke-width="10" stroke-linecap="round"/><line x1="520" y1="300" x2="560" y2="400" stroke="#2b2b30" stroke-width="10" stroke-linecap="round"/><line x1="450" y1="315" x2="450" y2="400" stroke="#2b2b30" stroke-width="10" stroke-linecap="round"/>
+<text class="xq-cap" x="700" y="230" text-anchor="middle">400 g</text><text class="xq-cap2" x="700" y="258" text-anchor="middle">de carne de adult</text>
+</svg>"""
+_s_show.SITE['showcase'] = {
+    'acc': '#d9541e', 'glow': '#ffb26b', 'hero_bg': '#3a1a0e',
+    'eyebrow': 'Grătare 2026', 'h1': 'Focul e partea ușoară. Restul îl calculăm noi.',
+    'sub': 'Trei grătare care merită banii și un calculator pentru câtă carne, câți mici și cât cărbune iei.',
+    'cta1': ('Vezi cele 3 grătare', '#gama'), 'cta2': ('Calculează carnea', '/calculator-gratar.html'),
+    'svg': _SVG,
+    'css': """.xq-fl{transform-origin:450px 210px;animation:xqf .6s ease-in-out infinite alternate}.xq-smoke{animation:xqs 5s ease-out infinite}.xq-smoke2{animation:xqs 5s ease-out 2.5s infinite}
+.xq-food{animation:xqd 1.6s ease-in-out infinite}.xq-cap{font:800 54px Inter,system-ui,sans-serif;fill:#ffb26b}.xq-cap2{font:600 18px Inter,system-ui,sans-serif;fill:#a1a1a6}
+@keyframes xqf{from{transform:scaleY(.8)}to{transform:scaleY(1.15)}}@keyframes xqs{0%{transform:translateY(40px);opacity:0}25%{opacity:.5}100%{transform:translateY(-110px);opacity:0}}
+@keyframes xqd{50%{transform:translateY(-2px)}}""",
+    'nav': [('#galerie', 'Pe scurt'), ('#cifre', 'Câtă carne'), ('#gama', 'Cele 3 grătare'), ('#fata-in-fata', 'Față în față'), ('#situatii', 'Ghiduri'), ('#compara', 'Comparator')],
+    'gallery_h': 'Pe scurt.', 'gallery_p': 'Terasă, familie sau gust de cărbune. Glisează.',
+    'gallery': [('weber-q-3200', 'Terasa.', 'Compact, pe gaz, pentru 2–4 persoane.'),
+                ('weber-spirit-e-325s', 'Familia.', '3 arzătoare și zonă de foc intens pentru steak.'),
+                ('weber-master-touch-57', 'Cărbunele.', 'Gustul clasic, poate și afuma.')],
+    'stats_h': 'Câtă mâncare îți trebuie?', 'stats_p': 'Regulile pe care se bazează calculatorul nostru.',
+    'stats': [('400', 'g', 'carne crudă de adult', 'apetit normal, cu garnituri'), ('65', 'g', 'un mic crud', 'socotit în calculator'),
+              ('150', 'g', 'legume de persoană', 'ardei, ciuperci, dovlecei'), ('3', 'kg', 'cărbune', 'pentru 1–2 ore pe un kettle')],
+    'stats_note': 'Cantități orientative. Pentru copii și pentru invitați pofticioși, calculatorul ajustează automat.',
+    'stats_cta': ('Calculează pentru petrecerea ta', '/calculator-gratar.html'),
+    'line_h': 'Cele 3 grătare.', 'line_p': 'Am păstrat doar ce merită: câte unul pentru fiecare stil.',
+    'line': [('weber-q-3200', '6,36 kW'), ('weber-spirit-e-325s', '9,38 kW'), ('weber-master-touch-57', '57 cm')],
+    'cmp_h': 'Gaz sau cărbune?', 'cmp_p': 'Cel mai popular pe gaz și clasicul pe cărbune, față în față.',
+    'cmp': [('weber-spirit-e-325s', [('Combustibil', 'gaz'), ('Arzătoare', '3'), ('Putere', '9,38 kW'), ('Pornire', 'imediată'), ('Gust', 'curat, controlat')]),
+            ('weber-master-touch-57', [('Combustibil', 'cărbune'), ('Diametru', '57 cm'), ('Greutate', '21 kg'), ('Pornire', '~20 min'), ('Gust', 'fum, cărbune')])],
+    'sit_h': 'Înainte să cumperi.', 'sit_p': 'Ghidurile care răspund la întrebările reale.',
+    'sit': [('/tipuri-de-gratar.html', '🔥', 'Tipuri de grătar', 'Gaz, cărbune, electric sau plită.', '#7a2e14', '#2b0f06'),
+            ('/gratar-pe-gaz-cum-alegi.html', '🍖', 'Grătar pe gaz', 'Cum alegi fără să plătești degeaba.', '#5a3a1b', '#211408'),
+            ('/carbune-sau-brichete.html', '⚫', 'Cărbune sau brichete', 'Ce ține mai mult și ce gust dă.', '#3d3d45', '#121216'),
+            ('/weber-q-vs-spirit.html', '⚖️', 'Weber Q sau Spirit', 'Diferențele care contează.', '#1f3a5f', '#0b1622')],
+}
