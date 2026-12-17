@@ -358,3 +358,13 @@ _s_show.SITE['showcase'] = {
             ('/carbune-sau-brichete.html', '⚫', 'Cărbune sau brichete', 'Ce ține mai mult și ce gust dă.', '#3d3d45', '#121216'),
             ('/weber-q-vs-spirit.html', '⚖️', 'Weber Q sau Spirit', 'Diferențele care contează.', '#1f3a5f', '#0b1622')],
 }
+
+# --- 17 dic 2026: enfoque de nicho: grătar pe gaz
+import site_gratarexpert as _s_n, site_gratarexpert_p as _p_n
+_p_n.CFG['title'] = 'Grătar pe gaz 2026: ce model alegi + calculator grătar'
+_p_n.CFG['desc'] = ('Ce grătar pe gaz alegi în 2026: Weber Q, Spirit sau Genesis după câți oameni gătești, cât spațiu ai și ce buget. '
+                    'Plus calculator pentru câtă carne și câți mici iei.')
+_p_n.CFG['h1'] = 'Grătar pe gaz: ce model alegi în 2026'
+_s_n.SITE['showcase']['eyebrow'] = 'Grătare pe gaz 2026'
+_s_n.SITE['showcase']['h1'] = 'Grătar pe gaz. Aprinzi și gătești.'
+_s_n.SITE['showcase']['sub'] = 'Fără cărbune și fără așteptat jarul. Grătarele pe gaz care merită banii, pentru balcon, curte sau familie mare.'
